@@ -1,0 +1,13 @@
+,Clásico (SVM),Profundo (MobileNetV2)
+latencia mediana 1 img (ms),3.1538254999929904,14.597042499957524
+latencia p95 (ms),3.926750400020751,17.15698735002036
+rendimiento por lotes (img/s),361.8544902552829,260.2862352895865
+tamaño del modelo en disco (MB),3.084373,22.990785
+parámetros,1090 vectores de soporte × 348 dims,"2,261,827"
+tiempo de ajuste/entrenamiento (s),106.3336169719696,289.0444686412811
+configuraciones probadas,54,1
+memoria de parámetros (MB),3.03456,9.047308
+operaciones por imagen,"filtros, morfología y HOG sobre 150×150 (orden de 10⁶)",≈0.15 GMAC (MobileNetV2 a 160×160)
+requiere GPU,no,no (CPU suficiente)
+dependencias,"OpenCV, scikit-image, scikit-learn",TensorFlow/Keras (+ pesos ImageNet)
+anotación requerida,etiqueta por imagen,etiqueta por imagen

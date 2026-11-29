@@ -1,0 +1,236 @@
+{
+ "tabla_ref": [
+  {
+   "enfoque": "Clásico (SVM)",
+   "precision macro": 0.9141848390446521,
+   "recall macro": 0.9059139784946236,
+   "F1 macro": 0.9053124779234176,
+   "IC95 F1 (por mano)": "[0.829, 0.970]",
+   "accuracy": 0.9059139784946236
+  },
+  {
+   "enfoque": "Profundo (MobileNetV2)",
+   "precision macro": 0.9448265822324126,
+   "recall macro": 0.9381720430107526,
+   "F1 macro": 0.9367819196652148,
+   "IC95 F1 (por mano)": "[0.857, 1.000]",
+   "accuracy": 0.9381720430107527
+  }
+ ],
+ "por_condicion": [
+  {
+   "condición": "referencia",
+   "enfoque": "Clásico",
+   "F1 macro": 0.9053124779234176,
+   "IC95 inf": 0.8290836401805463,
+   "IC95 sup": 0.970401947110783,
+   "accuracy": 0.9059139784946236,
+   "recall papel": 0.7903225806451613,
+   "recall piedra": 1.0,
+   "recall tijera": 0.9274193548387096
+  },
+  {
+   "condición": "referencia",
+   "enfoque": "Profundo",
+   "F1 macro": 0.9367819196652148,
+   "IC95 inf": 0.8568493964653753,
+   "IC95 sup": 1.0,
+   "accuracy": 0.9381720430107527,
+   "recall papel": 0.8145161290322581,
+   "recall piedra": 1.0,
+   "recall tijera": 1.0
+  },
+  {
+   "condición": "ruido",
+   "enfoque": "Clásico",
+   "F1 macro": 0.7428524387417822,
+   "IC95 inf": 0.6751107419712071,
+   "IC95 sup": 0.8137564210687985,
+   "accuracy": 0.75,
+   "recall papel": 0.9516129032258065,
+   "recall piedra": 0.8225806451612904,
+   "recall tijera": 0.47580645161290325
+  },
+  {
+   "condición": "ruido",
+   "enfoque": "Profundo",
+   "F1 macro": 0.710120343586111,
+   "IC95 inf": 0.6359845836246795,
+   "IC95 sup": 0.810508241353379,
+   "accuracy": 0.7580645161290323,
+   "recall papel": 0.27419354838709675,
+   "recall piedra": 1.0,
+   "recall tijera": 1.0
+  },
+  {
+   "condición": "iluminación variable",
+   "enfoque": "Clásico",
+   "F1 macro": 0.4051356822190155,
+   "IC95 inf": 0.3517486620300927,
+   "IC95 sup": 0.4593801181672608,
+   "accuracy": 0.4489247311827957,
+   "recall papel": 0.49193548387096775,
+   "recall piedra": 0.7338709677419355,
+   "recall tijera": 0.12096774193548387
+  },
+  {
+   "condición": "iluminación variable",
+   "enfoque": "Profundo",
+   "F1 macro": 0.8699220971965964,
+   "IC95 inf": 0.6821370165029341,
+   "IC95 sup": 0.9755690781704972,
+   "accuracy": 0.8763440860215054,
+   "recall papel": 0.6290322580645161,
+   "recall piedra": 1.0,
+   "recall tijera": 1.0
+  },
+  {
+   "condición": "fondo complejo",
+   "enfoque": "Clásico",
+   "F1 macro": 0.41801650015726216,
+   "IC95 inf": 0.3625392198098188,
+   "IC95 sup": 0.4736986965240709,
+   "accuracy": 0.4327956989247312,
+   "recall papel": 0.49193548387096775,
+   "recall piedra": 0.5887096774193549,
+   "recall tijera": 0.21774193548387097
+  },
+  {
+   "condición": "fondo complejo",
+   "enfoque": "Profundo",
+   "F1 macro": 0.8846519187102029,
+   "IC95 inf": 0.8457747740323285,
+   "IC95 sup": 0.9290438603718657,
+   "accuracy": 0.8897849462365591,
+   "recall papel": 0.6935483870967742,
+   "recall piedra": 0.9838709677419355,
+   "recall tijera": 0.9919354838709677
+  },
+  {
+   "condición": "rotación",
+   "enfoque": "Clásico",
+   "F1 macro": 0.17297187074063344,
+   "IC95 inf": 0.16666666666666666,
+   "IC95 sup": 0.18364668021680217,
+   "accuracy": 0.33602150537634407,
+   "recall papel": 0.0,
+   "recall piedra": 1.0,
+   "recall tijera": 0.008064516129032258
+  },
+  {
+   "condición": "rotación",
+   "enfoque": "Profundo",
+   "F1 macro": 0.47498309041230846,
+   "IC95 inf": 0.39755725961877164,
+   "IC95 sup": 0.5406915589347081,
+   "accuracy": 0.5161290322580645,
+   "recall papel": 0.2661290322580645,
+   "recall piedra": 1.0,
+   "recall tijera": 0.28225806451612906
+  }
+ ],
+ "comparacion_por_mano": [
+  {
+   "condición": "referencia",
+   "ΔF1 (prof − clás)": 0.03146944174179722,
+   "IC95 inf": -0.09107623685325705,
+   "IC95 sup": 0.13830789596395765,
+   "p (permutación por mano)": 0.75,
+   "solo clásico acierta (imgs)": 20,
+   "solo profundo acierta (imgs)": 32
+  },
+  {
+   "condición": "ruido",
+   "ΔF1 (prof − clás)": -0.032732095155671215,
+   "IC95 inf": -0.1405111364906522,
+   "IC95 sup": 0.08052332323571228,
+   "p (permutación por mano)": 0.84228515625,
+   "solo clásico acierta (imgs)": 85,
+   "solo profundo acierta (imgs)": 88
+  },
+  {
+   "condición": "iluminación variable",
+   "ΔF1 (prof − clás)": 0.4647864149775809,
+   "IC95 inf": 0.2994755907583746,
+   "IC95 sup": 0.5780095431955624,
+   "p (permutación por mano)": 0.0068359375,
+   "solo clásico acierta (imgs)": 19,
+   "solo profundo acierta (imgs)": 178
+  },
+  {
+   "condición": "fondo complejo",
+   "ΔF1 (prof − clás)": 0.4666354185529407,
+   "IC95 inf": 0.3916292319801973,
+   "IC95 sup": 0.5496101834734616,
+   "p (permutación por mano)": 0.00146484375,
+   "solo clásico acierta (imgs)": 12,
+   "solo profundo acierta (imgs)": 182
+  },
+  {
+   "condición": "rotación",
+   "ΔF1 (prof − clás)": 0.302011219671675,
+   "IC95 inf": 0.22663394614828977,
+   "IC95 sup": 0.3665290126564199,
+   "p (permutación por mano)": 0.0078125,
+   "solo clásico acierta (imgs)": 1,
+   "solo profundo acierta (imgs)": 68
+  }
+ ],
+ "recursos": {
+  "Clásico (SVM)": {
+   "latencia mediana 1 img (ms)": "3.1538254999929904",
+   "latencia p95 (ms)": "3.926750400020751",
+   "rendimiento por lotes (img/s)": "361.8544902552829",
+   "tamaño del modelo en disco (MB)": "3.084373",
+   "parámetros": "1090 vectores de soporte × 348 dims",
+   "tiempo de ajuste/entrenamiento (s)": "106.3336169719696",
+   "configuraciones probadas": "54",
+   "memoria de parámetros (MB)": "3.03456",
+   "operaciones por imagen": "filtros, morfología y HOG sobre 150×150 (orden de 10⁶)",
+   "requiere GPU": "no",
+   "dependencias": "OpenCV, scikit-image, scikit-learn",
+   "anotación requerida": "etiqueta por imagen"
+  },
+  "Profundo (MobileNetV2)": {
+   "latencia mediana 1 img (ms)": "14.597042499957524",
+   "latencia p95 (ms)": "17.15698735002036",
+   "rendimiento por lotes (img/s)": "260.2862352895865",
+   "tamaño del modelo en disco (MB)": "22.990785",
+   "parámetros": "2,261,827",
+   "tiempo de ajuste/entrenamiento (s)": "289.0444686412811",
+   "configuraciones probadas": "1",
+   "memoria de parámetros (MB)": "9.047308",
+   "operaciones por imagen": "≈0.15 GMAC (MobileNetV2 a 160×160)",
+   "requiere GPU": "no (CPU suficiente)",
+   "dependencias": "TensorFlow/Keras (+ pesos ImageNet)",
+   "anotación requerida": "etiqueta por imagen"
+  }
+ },
+ "config_clasico": {
+  "t_max": "40",
+  "usar_hog": "True",
+  "C": "1",
+  "gamma": "0.001"
+ },
+ "hardware": {
+  "CPU": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "núcleos lógicos": "4",
+  "RAM (GB)": "16.9",
+  "GPU": "ninguna",
+  "SO": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "Python": "3.13.18",
+  "TensorFlow": "2.21.0",
+  "Keras": "3.15.1",
+  "OpenCV": "5.1.0",
+  "scikit-learn": "1.9.1",
+  "scikit-image": "0.26.0"
+ },
+ "config_profundo": {
+  "arquitectura": "MobileNetV2 (ImageNet) + GAP + Dropout 0.2 + Densa 3",
+  "entrada": 160,
+  "etapa1": "base congelada, Adam 1e-3, máx 8 épocas, batch 32",
+  "etapa2": "fine-tuning desde block_13_expand, BN congeladas, Adam 1e-5, máx 6 épocas",
+  "early_stopping": "val_loss, paciencia 2",
+  "semilla": 42
+ }
+}
